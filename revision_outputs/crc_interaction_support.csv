@@ -1,0 +1,121 @@
+cell_pair,n_images_group_0,n_images_group_1,n_images_total
+B cells × CD163+ macros,41.0,49.0,90.0
+B cells × CD4+ T cells,15.0,13.0,28.0
+B cells × CD68+ macros,31.0,49.0,80.0
+B cells × CD8+ T cells,42.0,53.0,95.0
+B cells × NK cells,2.0,4.0,6.0
+B cells × Tregs,24.0,51.0,75.0
+B cells × adipocytes,19.0,11.0,30.0
+B cells × generic immune,30.0,33.0,63.0
+B cells × granulocytes,38.0,51.0,89.0
+B cells × memory CD4+ T,42.0,52.0,94.0
+B cells × plasma cells,38.0,43.0,81.0
+B cells × smooth muscle,35.0,49.0,84.0
+B cells × stroma,41.0,52.0,93.0
+B cells × tumor cells,41.0,52.0,93.0
+B cells × vasculature,40.0,53.0,93.0
+CD163+ macros × CD4+ T cells,17.0,13.0,30.0
+CD163+ macros × CD68+ macros,41.0,60.0,101.0
+CD163+ macros × CD8+ T cells,63.0,70.0,133.0
+CD163+ macros × NK cells,2.0,3.0,5.0
+CD163+ macros × Tregs,35.0,60.0,95.0
+CD163+ macros × adipocytes,28.0,14.0,42.0
+CD163+ macros × generic immune,47.0,34.0,81.0
+CD163+ macros × granulocytes,59.0,70.0,129.0
+CD163+ macros × memory CD4+ T,61.0,69.0,130.0
+CD163+ macros × plasma cells,54.0,52.0,106.0
+CD163+ macros × smooth muscle,53.0,64.0,117.0
+CD163+ macros × stroma,64.0,72.0,136.0
+CD163+ macros × tumor cells,64.0,72.0,136.0
+CD163+ macros × vasculature,62.0,66.0,128.0
+CD4+ T cells × CD68+ macros,13.0,13.0,26.0
+CD4+ T cells × CD8+ T cells,17.0,14.0,31.0
+CD4+ T cells × NK cells,1.0,3.0,4.0
+CD4+ T cells × Tregs,10.0,14.0,24.0
+CD4+ T cells × adipocytes,9.0,5.0,14.0
+CD4+ T cells × generic immune,12.0,10.0,22.0
+CD4+ T cells × granulocytes,14.0,13.0,27.0
+CD4+ T cells × memory CD4+ T,17.0,14.0,31.0
+CD4+ T cells × plasma cells,17.0,11.0,28.0
+CD4+ T cells × smooth muscle,11.0,12.0,23.0
+CD4+ T cells × stroma,16.0,14.0,30.0
+CD4+ T cells × tumor cells,17.0,14.0,31.0
+CD4+ T cells × vasculature,16.0,14.0,30.0
+CD68+ macros × CD8+ T cells,43.0,62.0,105.0
+CD68+ macros × NK cells,2.0,3.0,5.0
+CD68+ macros × Tregs,29.0,58.0,87.0
+CD68+ macros × adipocytes,18.0,12.0,30.0
+CD68+ macros × generic immune,34.0,34.0,68.0
+CD68+ macros × granulocytes,39.0,60.0,99.0
+CD68+ macros × memory CD4+ T,42.0,62.0,104.0
+CD68+ macros × plasma cells,36.0,46.0,82.0
+CD68+ macros × smooth muscle,37.0,57.0,94.0
+CD68+ macros × stroma,43.0,61.0,104.0
+CD68+ macros × tumor cells,41.0,62.0,103.0
+CD68+ macros × vasculature,42.0,62.0,104.0
+CD8+ T cells × NK cells,2.0,3.0,5.0
+CD8+ T cells × Tregs,36.0,62.0,98.0
+CD8+ T cells × adipocytes,26.0,15.0,41.0
+CD8+ T cells × generic immune,45.0,37.0,82.0
+CD8+ T cells × granulocytes,58.0,69.0,127.0
+CD8+ T cells × memory CD4+ T,61.0,70.0,131.0
+CD8+ T cells × plasma cells,54.0,52.0,106.0
+CD8+ T cells × smooth muscle,52.0,63.0,115.0
+CD8+ T cells × stroma,62.0,70.0,132.0
+CD8+ T cells × tumor cells,60.0,69.0,129.0
+CD8+ T cells × vasculature,60.0,65.0,125.0
+NK cells × Tregs,1.0,4.0,5.0
+NK cells × adipocytes,0.0,2.0,2.0
+NK cells × generic immune,1.0,4.0,5.0
+NK cells × granulocytes,2.0,4.0,6.0
+NK cells × memory CD4+ T,2.0,4.0,6.0
+NK cells × plasma cells,2.0,4.0,6.0
+NK cells × smooth muscle,2.0,4.0,6.0
+NK cells × stroma,2.0,3.0,5.0
+NK cells × tumor cells,2.0,3.0,5.0
+NK cells × vasculature,2.0,4.0,6.0
+Tregs × adipocytes,17.0,13.0,30.0
+Tregs × generic immune,28.0,37.0,65.0
+Tregs × granulocytes,35.0,61.0,96.0
+Tregs × memory CD4+ T,36.0,63.0,99.0
+Tregs × plasma cells,32.0,48.0,80.0
+Tregs × smooth muscle,29.0,55.0,84.0
+Tregs × stroma,37.0,62.0,99.0
+Tregs × tumor cells,35.0,62.0,97.0
+Tregs × vasculature,36.0,62.0,98.0
+adipocytes × generic immune,20.0,12.0,32.0
+adipocytes × granulocytes,27.0,15.0,42.0
+adipocytes × memory CD4+ T,28.0,15.0,43.0
+adipocytes × plasma cells,24.0,12.0,36.0
+adipocytes × smooth muscle,22.0,14.0,36.0
+adipocytes × stroma,27.0,15.0,42.0
+adipocytes × tumor cells,27.0,15.0,42.0
+adipocytes × vasculature,27.0,14.0,41.0
+generic immune × granulocytes,41.0,39.0,80.0
+generic immune × memory CD4+ T,44.0,39.0,83.0
+generic immune × plasma cells,38.0,31.0,69.0
+generic immune × smooth muscle,35.0,32.0,67.0
+generic immune × stroma,45.0,40.0,85.0
+generic immune × tumor cells,41.0,36.0,77.0
+generic immune × vasculature,45.0,37.0,82.0
+granulocytes × memory CD4+ T,56.0,69.0,125.0
+granulocytes × plasma cells,50.0,52.0,102.0
+granulocytes × smooth muscle,48.0,63.0,111.0
+granulocytes × stroma,59.0,71.0,130.0
+granulocytes × tumor cells,58.0,70.0,128.0
+granulocytes × vasculature,57.0,66.0,123.0
+memory CD4+ T × plasma cells,52.0,52.0,104.0
+memory CD4+ T × smooth muscle,50.0,63.0,113.0
+memory CD4+ T × stroma,60.0,70.0,130.0
+memory CD4+ T × tumor cells,58.0,69.0,127.0
+memory CD4+ T × vasculature,59.0,66.0,125.0
+plasma cells × smooth muscle,44.0,46.0,90.0
+plasma cells × stroma,53.0,52.0,105.0
+plasma cells × tumor cells,52.0,52.0,104.0
+plasma cells × vasculature,50.0,53.0,103.0
+smooth muscle × stroma,52.0,64.0,116.0
+smooth muscle × tumor cells,51.0,64.0,115.0
+smooth muscle × vasculature,52.0,62.0,114.0
+stroma × tumor cells,61.0,72.0,133.0
+stroma × vasculature,61.0,67.0,128.0
+tumor cells × vasculature,59.0,66.0,125.0

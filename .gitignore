@@ -1,0 +1,15 @@
+# Patient-level cell tables are never committed
+data/*.csv
+data/*.parquet
+data/*.xlsx
+# Per-image tables derived from the pancreatic cohort are not committed
+revision_outputs/pancreatic_*pair_table.csv
+revision_outputs/pancreatic_interaction_table.csv
+revision_outputs/pancreatic_cell_counts_by_image.csv
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.venv/

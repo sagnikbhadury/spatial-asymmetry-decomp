@@ -1,0 +1,11 @@
+pathology_name,type,assignment_reason,size
+IPMN,CD163 macrophage,APC/CD163 lineage,7831
+IPMN,CD4 T cell,CD3+CD8-FoxP3- lineage,4714
+IPMN,CD8 T cell,CD3+CD8+ lineage,7508
+IPMN,Epithelial,PanCK/epithelial lineage,93465
+IPMN,Ignore/other,no supported lineage marker,85675
+PDAC,CD163 macrophage,APC/CD163 lineage,8385
+PDAC,CD4 T cell,CD3+CD8-FoxP3- lineage,18823
+PDAC,CD8 T cell,CD3+CD8+ lineage,23445
+PDAC,Epithelial,PanCK/epithelial lineage,110161
+PDAC,Ignore/other,no supported lineage marker,186007

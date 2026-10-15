@@ -1,0 +1,2 @@
+cell_pair,n_images,n_patients,total,total_se,total_p_t,abundance_plugin,abundance_boot_mean,abundance_ci_low,abundance_ci_high,abundance_p_boot,organization,organization_se,organization_p_t,n_boot,total_q,abundance_q,organization_q
+CD4 T cell × CD8 T cell,102,86,25.046505731697042,6.406763354759536,0.00018542754783409845,34.431927961981245,34.47574874296098,23.2363267753071,46.89172721903091,0.0002,-9.385422230284192,3.893353242834183,0.018080748951457015,9999,0.00018542754783409845,0.0002,0.018080748951457015

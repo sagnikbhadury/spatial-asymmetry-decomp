@@ -1,0 +1,25 @@
+{
+  "simulation_replicates_per_scenario": 100,
+  "crc_pairs_analyzed": 118,
+  "crc_abundance_components_by_q05": 0,
+  "crc_residual_components_by_q05": 0,
+  "crc_total_effects_by_q05": 1,
+  "crc_min10_pairs_analyzed": 94,
+  "pancreatic_physical_cells_reprocessed": 546014,
+  "pancreatic_supported_lineage_cells": 274332,
+  "pancreatic_patients": 141,
+  "pancreatic_images": 207,
+  "pancreatic_pairs_meeting_group_image_rule": 1,
+  "pancreatic_supported_pair": "CD4 T cell × CD8 T cell",
+  "pancreatic_supported_pair_images": 102,
+  "pancreatic_supported_pair_patients": 86,
+  "pancreatic_supported_pair_total_effect": 25.0465,
+  "pancreatic_supported_pair_abundance_component": 34.406,
+  "pancreatic_supported_pair_adjusted_residual": -9.385,
+  "benchmark_discoveries_by_method": {
+    "context_conditioned_log2_oe_proxy": 1,
+    "giotto_log2_observed_expected": 1,
+    "spicyr_aligned_count_adjusted": 1,
+    "squidpy_permutation_z": 1
+  }
+}

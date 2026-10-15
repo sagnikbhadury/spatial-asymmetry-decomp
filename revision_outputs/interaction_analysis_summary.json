@@ -1,0 +1,38 @@
+{
+  "radius": 30.0,
+  "primary_outcome": "colocalization_emp",
+  "crc": {
+    "pairs_supported": 104,
+    "colocalization_emp": {
+      "pairs_analyzed": 104,
+      "total_by": 2,
+      "abundance_by": 0,
+      "organization_by": 0,
+      "organization_bh": 0
+    },
+    "imbalance_emp": {
+      "pairs_analyzed": 104,
+      "total_by": 0,
+      "abundance_by": 0,
+      "organization_by": 0,
+      "organization_bh": 0
+    }
+  },
+  "pancreatic": {
+    "pairs_supported": 1,
+    "colocalization_emp": {
+      "pairs_analyzed": 1,
+      "total_by": 0,
+      "abundance_by": 0,
+      "organization_by": 1,
+      "organization_bh": 1
+    },
+    "imbalance_emp": {
+      "pairs_analyzed": 1,
+      "total_by": 1,
+      "abundance_by": 1,
+      "organization_by": 1,
+      "organization_bh": 1
+    }
+  }
+}

@@ -1,0 +1,7 @@
+cell_a,cell_b,cell_pair,n_images_total,n_images_both_present,n_images_both_ge_10,n_ipmn_both_present,n_pdac_both_present,pct_images_both_present,pct_images_both_ge_10
+CD4 T cell,CD8 T cell,CD4 T cell × CD8 T cell,207,102,80,37,65,0.4927536231884058,0.3864734299516908
+CD4 T cell,Epithelial,CD4 T cell × Epithelial,207,6,6,0,6,0.028985507246376812,0.028985507246376812
+CD8 T cell,Epithelial,CD8 T cell × Epithelial,207,5,3,0,5,0.024154589371980676,0.014492753623188406
+CD163 macrophage,CD4 T cell,CD163 macrophage × CD4 T cell,207,2,2,0,2,0.00966183574879227,0.00966183574879227
+CD163 macrophage,CD8 T cell,CD163 macrophage × CD8 T cell,207,2,1,0,2,0.00966183574879227,0.004830917874396135
+CD163 macrophage,Epithelial,CD163 macrophage × Epithelial,207,0,0,0,0,0.0,0.0

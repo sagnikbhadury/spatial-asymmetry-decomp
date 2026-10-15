@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the manuscript below."
+title: "asymmetry-decomp: directional coverage, signed asymmetry and a parallel-mediator decomposition of abundance and organization pathways"
+version: 0.3.0
+date-released: 2026-10-14
+authors:
+  - family-names: Bhadury
+    given-names: Sagnik
+    affiliation: "Department of Epidemiology, Biostatistics and Informatics, University of Pennsylvania"
+  - family-names: Frankel
+    given-names: Timothy L.
+    affiliation: "Department of Surgery, University of Michigan"
+  - family-names: Rao
+    given-names: Arvind
+    affiliation: "Department of Computational Medicine and Bioinformatics, University of Michigan"
+preferred-citation:
+  type: article
+  title: "A mediation framework separates compositional and organizational pathways in directional cellular proximity"
+  authors:
+    - family-names: Bhadury
+      given-names: Sagnik
+    - family-names: Frankel
+      given-names: Timothy L.
+    - family-names: Rao
+      given-names: Arvind
+  year: 2026
+  journal: "manuscript in preparation"
