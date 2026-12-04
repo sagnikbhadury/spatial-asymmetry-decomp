@@ -16,3 +16,8 @@ dist/
 # Clinical linkage: patient-level tables are not committed
 revision_outputs/*_clinical/*patient_table.csv
 revision_outputs/*_clinical/*cleaning_log.csv
+# Pancreatic clinical linkage and image-level figures are never committed
+analysis/run_pdac_clinical_linkage.py
+revision_outputs/pdac_clinical/
+revision_outputs/review_figures/fig_spatial_fields.png
+revision_outputs/review_figures/fig_mediator_overlap.png

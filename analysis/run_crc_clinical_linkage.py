@@ -1,6 +1,6 @@
 """Link the CRC lead pair (B cells -- CD163+ macrophages) to overall survival.
 
-The same experiment as ``run_pdac_clinical_linkage.py``, applied to the colorectal
+Survival linkage of the pathway scores in the colorectal
 CODEX cohort (35 patients) and the public clinical annotation of the source study
 (TCIA deposit of Schurch et al. 2020, doi 10.7937/TCIA.2020.FQN0-0326, CC BY 4.0;
 cleaned table ``CRC_patient_clinical_tcia.csv``).
@@ -15,8 +15,7 @@ cleaned table ``CRC_patient_clinical_tcia.csv``).
    cohort is node positive (stage III-IV), so the nodal adjustment is N2 against
    N1; the number of involved nodes separates survival within stage III colon
    cancer (Gunderson et al. 2010, J Clin Oncol 28:264).  The two pathway scores
-   are also fitted jointly.  p-values are unadjusted Wald values, as in the
-   PDAC analysis.
+   are also fitted jointly.  p-values are unadjusted Wald values.
 3. Sensitivity: images with at least 10 cells of each type; adjustment for the
    CLR/DII group instead of N (the group is the exposure of the decomposition and
    is itself prognostic: Graham and Appelman 1990; Vayrynen et al. 2014);
@@ -37,7 +36,7 @@ import pandas as pd
 
 HERE = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from run_pdac_clinical_linkage import forest, reverse_km_median, survival_table  # noqa: E402
+from survival_tools import forest, reverse_km_median, survival_table  # noqa: E402
 
 PAIRS = HERE / "legacy_results" / "CRC_sensitivity_analysis" / "threshold_30um" / "decomposition_data.csv"
 CLIN = Path(os.environ.get("CRC_CLINICAL", HERE / "data" / "CRC_patient_clinical_tcia.csv"))
