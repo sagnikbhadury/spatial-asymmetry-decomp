@@ -1,0 +1,9 @@
+feature,corr_with_dii
+log CD163+ macrophage count,0.47901261389707195
+log B cell count,-0.20729350059027396
+B cells covered by CD163+ (%),0.44902125531080167
+CD163+ covered by B cells (%),-0.44388103130596435
+Signed asymmetry Y,-0.5371192259997235
+Symmetric coverage S,0.32021808274141494
+Compositional score,-0.5507972159932153
+Organization score,-0.3511787773770915

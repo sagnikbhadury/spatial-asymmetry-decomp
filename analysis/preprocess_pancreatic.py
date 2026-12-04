@@ -9,6 +9,7 @@ all spatial analyses; they are retained only in the audit export.
 
 from __future__ import annotations
 
+import os
 import re
 import sys
 from pathlib import Path
@@ -27,7 +28,8 @@ from asymmetry_decomp.core import build_pair_table, decompose_pair_table
 # excluded), so the options are passed explicitly here to keep these outputs reproducible.
 LEGACY_INFERENCE = dict(reference="normal", abundance_estimate="bootstrap_mean", exclude_degenerate=False)
 
-SOURCE_ROOT = Path(r"C:\Users\bhadury\University of Michigan Dropbox\Sagnik Bhadury\PanC Path")
+# Folder with the source phenotype exports (not distributed); set PANC_SOURCE_ROOT.
+SOURCE_ROOT = Path(os.environ.get("PANC_SOURCE_ROOT", "data/PanC Path"))
 OUT = PROJECT / "revision_outputs"
 DATA = PROJECT / "data"
 FLAGS = ["Treg", "APC", "Epithelial", "HelperT", "PDL1_CD3", "PDL1_CD8",

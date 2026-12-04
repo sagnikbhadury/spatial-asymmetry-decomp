@@ -8,6 +8,7 @@ version = "0.3.0"
 description = "Directional coverage, signed asymmetry and a parallel-mediator decomposition of abundance and organization pathways in multiplexed tissue images"
 readme = "README.md"
 requires-python = ">=3.10"
+license = { text = "MIT" }
 authors = [{ name = "Sagnik Bhadury", email = "bhadury@upenn.edu" }]
 keywords = ["spatial statistics", "multiplexed imaging", "directional proximity", "mediation", "tumor microenvironment"]
 dependencies = [

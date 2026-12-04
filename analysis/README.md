@@ -15,7 +15,7 @@ tables those steps write are the ones the manuscript reports.
 
 | Order | Script | What it produces |
 |---|---|---|
-| 1 | `preprocess_pancreatic.py` | Rebuilds the pancreatic cell table as one row per cell with one lineage label (`data/PANC_cells_base_types.csv`), the 30-unit pair table and the corrected decomposition (`revision_outputs/pancreatic_corrected_{decomposition,min10_sensitivity}.csv`, rephenotyping audit). Needs the source phenotype exports (path at the top of the script). |
+| 1 | `preprocess_pancreatic.py` | Rebuilds the pancreatic cell table as one row per cell with one lineage label (`data/PANC_cells_base_types.csv`), the 30-unit pair table and the corrected decomposition (`revision_outputs/pancreatic_corrected_{decomposition,min10_sensitivity}.csv`, rephenotyping audit). Needs the source phenotype exports (environment variable `PANC_SOURCE_ROOT`). |
 | 2 | `run_revision_analyses.py` | The original simulation (`simulation_{replicate_results,summary}.csv`), the CRC decomposition of all pairs at 30 units with the legacy inference (`crc_all_pairs_revised.csv`, `crc_min10_sensitivity.csv`, `crc_symmetric_coverage.csv`), the pancreatic sparsity audit, and the composition-aware CRC benchmark (`crc_method_benchmark.csv`). Needs the CRC cell table for the benchmark. |
 | 3 | `run_radius_sensitivity_revised.py` | CRC decomposition at 10, 20, 30, 40 and 50 units from the legacy pair tables (`crc_radius_{10..50}um_revised.csv`, `crc_radius_sensitivity_revised.csv`), legacy inference. |
 | 4 | `run_pancreatic_extension.py` | Pancreatic pair support, pair tables and decompositions at 10 to 50 units (`pancreatic_radius_sensitivity.csv`) and the pancreatic benchmark (`pancreatic_method_benchmark.csv`). Needs `data/PANC_cells_base_types.csv`. |
@@ -25,6 +25,9 @@ tables those steps write are the ones the manuscript reports.
 | 8 | `make_review_figures.py` | The manuscript figures (`revision_outputs/review_figures/fig_*.png`): spatial fields, raw terms (main and appendix), CRC forest plot, radius sensitivity. Needs both cell tables for the spatial-fields figure. |
 | 9 | `recompute_t_reference.py` | From the saved CRC tables: the primary CRC table under the t_{G-1} reference (`review_crc_primary_t_reference.csv`; no pair passes BY) and the radius table with degenerate zero-variance pairs excluded before correction (`crc_radius_sensitivity_nondegenerate_q.csv`). Prints the discovery counts by radius under both references. |
 | 10 | `make_revision_figures.py` | The 2026-08-11 figure set (superseded by step 8 except `figure_1_metric_definition.png`). |
+| 11 | `save_t_reference_tables.py` | Writes the t_{G-1}-reference p- and q-values the manuscript prints for the radius, minimum-count, symmetric-coverage and pancreatic-radius analyses (`t_reference_*.csv`). Reads saved tables only. |
+| 12 | `run_pdac_clinical_linkage.py` | Pancreatic CD4-CD8 pathway scores linked to overall survival and to nodal status within PDAC (`revision_outputs/pdac_clinical/`). Needs the pancreatic pair table and the PDAC clinical metadata (environment variable `PDAC_METADATA`), neither distributed; patient-level tables are not committed. |
+| 13 | `run_crc_clinical_linkage.py` | The same for the CRC lead pair, B cells with CD163+ macrophages, using the public TCIA clinical annotation of Schurch et al. 2020 (environment variable `CRC_CLINICAL`; `revision_outputs/crc_clinical/`). Imports helpers from step 12. |
 
 Steps 2 (simulation part), 5 (simulation) and 7D need no data. Steps 3, 6,
 7A to 7C and 8 (except the spatial fields) read the CRC per-image tables in

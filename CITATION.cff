@@ -3,6 +3,7 @@ message: "If you use this software, please cite the manuscript below."
 title: "asymmetry-decomp: directional coverage, signed asymmetry and a parallel-mediator decomposition of abundance and organization pathways"
 version: 0.3.0
 date-released: 2026-10-14
+license: MIT
 authors:
   - family-names: Bhadury
     given-names: Sagnik

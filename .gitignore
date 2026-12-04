@@ -13,3 +13,6 @@ __pycache__/
 build/
 dist/
 .venv/
+# Clinical linkage: patient-level tables are not committed
+revision_outputs/*_clinical/*patient_table.csv
+revision_outputs/*_clinical/*cleaning_log.csv

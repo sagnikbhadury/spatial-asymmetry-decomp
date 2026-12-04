@@ -1,0 +1,18 @@
+{
+  "outcome_model_coefficients_all_images":{
+    "g0":34.8899477199,
+    "c_prime":-8.3738393402,
+    "beta_a":8.2079422044,
+    "beta_b":-15.1105752438
+  },
+  "patients_linked":35,
+  "images_linked":131,
+  "deaths":17,
+  "median_followup_months_reverse_km":70.1183431953,
+  "n2":11,
+  "n1":24,
+  "stage_iv":8,
+  "dii":18,
+  "patients_min10":33,
+  "deaths_min10":16
+}

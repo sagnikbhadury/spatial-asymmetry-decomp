@@ -194,3 +194,7 @@ replicate) but not the signed asymmetry, by design.
 ## Citation
 
 See `CITATION.cff`.
+
+## License
+
+MIT; see `LICENSE`.
